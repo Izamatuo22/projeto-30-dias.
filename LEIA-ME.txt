@@ -1,19 +1,24 @@
-IZ FIT 2027 — VERSÃO COMPACTA
+IZ FIT 2027 — PAINEL COMPACTO
 
-Conteúdo: index.html, manifest.webmanifest, sw.js e ícones.
-
-ATUALIZAÇÃO
-1. Faça backup JSON se quiser guardar uma cópia dos dados atuais.
-2. Extraia este ZIP no computador.
-3. No repositório GitHub projeto-30-dias, substitua os seis arquivos na raiz.
-4. Faça commit e aguarde a publicação do GitHub Pages.
-5. Abra novamente https://izamatuo22.github.io/projeto-30-dias/.
+ARQUIVOS
+index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png.
 
 NOVA ORGANIZAÇÃO
-- Início: calendário semanal no topo e produtividade/performance acumulada do mês no final.
-- Registros: dados resumidos, musculação, alimentação, cardio e fechamento diário.
-- Evolução: medidas, relatórios, backup e configurações.
-- O fechamento diário permite marcar refeições, água e sono como OK e incluir observações.
+1. Painel: Treino e Cardio, Alimentação e Metas do Período.
+2. Ajustes: três cores (verde, azul e lilás).
 
-IMPORTANTE SOBRE OS REGISTROS
-Esta versão inicia um novo ciclo zerado. Na primeira abertura, os registros anteriores deste aplicativo serão limpos neste navegador/aparelho. Tema e metas pessoais são preservados. Não há sincronização automática entre aparelhos.
+COMO USAR
+- Em Treino e Cardio, marque Musculação e/ou Cardio no dia correspondente. Selecione um dia para escrever uma observação e confirme para guardar no histórico.
+- Em Alimentação, marque Excesso ou Falta (uma opção por dia), escreva a descrição e confirme. As observações ficam listadas por data.
+- Em Metas do Período, selecione período e foco, confira as datas sugeridas (editáveis) e confirme. Cada meta é preservada no histórico.
+- O avanço de Treino e Cardio é calculado pela proporção de dias marcados dentro do prazo da meta.
+- Registre peso e cintura do primeiro e do último dia da meta. O total de registros de medidas é exibido separadamente.
+
+ATUALIZAR NO GITHUB PAGES
+1. Baixe e extraia o ZIP no computador.
+2. Substitua os arquivos na raiz do repositório projeto-30-dias.
+3. Faça commit e aguarde a publicação do GitHub Pages.
+4. Reabra https://izamatuo22.github.io/projeto-30-dias/ no celular.
+
+DADOS
+Os dados são salvos localmente no navegador/aparelho. Não existe sincronização automática entre aparelhos. Esta atualização preserva os dados já existentes na chave local do aplicativo e acrescenta os novos campos.
