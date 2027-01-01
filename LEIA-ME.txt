@@ -1,7 +1,14 @@
-IZ FIT — pacote instalável
+IZ FIT 2027 — ATUALIZAÇÃO DE TREINOS
 
-Data-base do projeto: 01/01/2027.
-Inclui calendário de 30 dias com data e dia da semana, edição e exclusão de treinos, seleção de data, dez temas de cores e metas de produtividade ajustáveis por dia, semana ou mês.
+Esta atualização simplifica o registro de musculação para duas opções: superiores e inferiores.
+O registro de cardio e outros exercícios inclui caminhada, jump, aeróbica, corrida, aparelho elíptico, bicicleta ergométrica, pular corda, burpee, agachamento, funcional, esteira e outro, com campo para calorias queimadas.
 
-Para publicar: envie os seis arquivos para a raiz do repositório GitHub Pages existente, substituindo os arquivos anteriores, e confirme em Commit changes.
-Antes de atualizar, exporte um backup JSON pelo aplicativo. Os dados são guardados localmente no navegador/aparelho; não há sincronização automática entre aparelhos.
+INSTALAÇÃO NO GITHUB PAGES
+1. Antes de atualizar, abra o aplicativo atual e exporte um backup em Dados & ajustes.
+2. Extraia este ZIP no computador.
+3. No repositório GitHub, abra a pasta principal e selecione Add file > Upload files.
+4. Envie os seis arquivos extraídos, substituindo os arquivos de mesmo nome.
+5. Selecione Commit changes.
+6. Aguarde a publicação e abra novamente o endereço do aplicativo no celular.
+
+Os registros continuam salvos localmente no navegador. Para transferir para outro aparelho, exporte e importe o backup JSON.
