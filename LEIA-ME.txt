@@ -1,14 +1,20 @@
-IZ FIT 2027 — ATUALIZAÇÃO DE TREINOS
+IZ FIT 2027 — ATUALIZAÇÃO COM CALENDÁRIO E INTERFACE COMPACTA
 
-Esta atualização simplifica o registro de musculação para duas opções: superiores e inferiores.
-O registro de cardio e outros exercícios inclui caminhada, jump, aeróbica, corrida, aparelho elíptico, bicicleta ergométrica, pular corda, burpee, agachamento, funcional, esteira e outro, com campo para calorias queimadas.
+Conteúdo: index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png.
 
-INSTALAÇÃO NO GITHUB PAGES
-1. Antes de atualizar, abra o aplicativo atual e exporte um backup em Dados & ajustes.
-2. Extraia este ZIP no computador.
-3. No repositório GitHub, abra a pasta principal e selecione Add file > Upload files.
-4. Envie os seis arquivos extraídos, substituindo os arquivos de mesmo nome.
-5. Selecione Commit changes.
-6. Aguarde a publicação e abra novamente o endereço do aplicativo no celular.
+ATUALIZAÇÃO NO GITHUB PAGES
+1. Antes de substituir os arquivos, abra o IZ Fit atual e exporte um backup JSON em Dados, metas e configurações.
+2. Extraia todos os arquivos deste ZIP.
+3. No repositório GitHub, envie os arquivos extraídos para a raiz, substituindo os arquivos de mesmo nome.
+4. Faça Commit changes e aguarde a publicação do GitHub Pages.
+5. Abra novamente o endereço do aplicativo. O cache do PWA foi atualizado para solicitar os novos arquivos.
 
-Os registros continuam salvos localmente no navegador. Para transferir para outro aparelho, exporte e importe o backup JSON.
+NOVIDADES
+- Navegação resumida em Início, Registros e Evolução.
+- Calendário semanal no topo da tela inicial.
+- Flags independentes para musculação e cardio em cada dia.
+- A produtividade é recalculada automaticamente ao marcar ou desmarcar uma flag.
+- Registros antigos são mantidos; o formato de armazenamento local continua usando a chave projeto30dias-v1.
+
+IMPORTANTE
+Os dados continuam salvos localmente em cada aparelho/navegador. Para transferir registros entre dispositivos, use Exportar backup JSON e depois Importar backup no outro dispositivo.
