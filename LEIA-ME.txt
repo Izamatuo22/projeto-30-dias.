@@ -1,20 +1,19 @@
-IZ FIT 2027 — ATUALIZAÇÃO COM CALENDÁRIO E INTERFACE COMPACTA
+IZ FIT 2027 — VERSÃO COMPACTA
 
-Conteúdo: index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png.
+Conteúdo: index.html, manifest.webmanifest, sw.js e ícones.
 
-ATUALIZAÇÃO NO GITHUB PAGES
-1. Antes de substituir os arquivos, abra o IZ Fit atual e exporte um backup JSON em Dados, metas e configurações.
-2. Extraia todos os arquivos deste ZIP.
-3. No repositório GitHub, envie os arquivos extraídos para a raiz, substituindo os arquivos de mesmo nome.
-4. Faça Commit changes e aguarde a publicação do GitHub Pages.
-5. Abra novamente o endereço do aplicativo. O cache do PWA foi atualizado para solicitar os novos arquivos.
+ATUALIZAÇÃO
+1. Faça backup JSON se quiser guardar uma cópia dos dados atuais.
+2. Extraia este ZIP no computador.
+3. No repositório GitHub projeto-30-dias, substitua os seis arquivos na raiz.
+4. Faça commit e aguarde a publicação do GitHub Pages.
+5. Abra novamente https://izamatuo22.github.io/projeto-30-dias/.
 
-NOVIDADES
-- Navegação resumida em Início, Registros e Evolução.
-- Calendário semanal no topo da tela inicial.
-- Flags independentes para musculação e cardio em cada dia.
-- A produtividade é recalculada automaticamente ao marcar ou desmarcar uma flag.
-- Registros antigos são mantidos; o formato de armazenamento local continua usando a chave projeto30dias-v1.
+NOVA ORGANIZAÇÃO
+- Início: calendário semanal no topo e produtividade/performance acumulada do mês no final.
+- Registros: dados resumidos, musculação, alimentação, cardio e fechamento diário.
+- Evolução: medidas, relatórios, backup e configurações.
+- O fechamento diário permite marcar refeições, água e sono como OK e incluir observações.
 
-IMPORTANTE
-Os dados continuam salvos localmente em cada aparelho/navegador. Para transferir registros entre dispositivos, use Exportar backup JSON e depois Importar backup no outro dispositivo.
+IMPORTANTE SOBRE OS REGISTROS
+Esta versão inicia um novo ciclo zerado. Na primeira abertura, os registros anteriores deste aplicativo serão limpos neste navegador/aparelho. Tema e metas pessoais são preservados. Não há sincronização automática entre aparelhos.
