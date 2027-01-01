@@ -22,3 +22,5 @@ ATUALIZAR NO GITHUB PAGES
 
 DADOS
 Os dados são salvos localmente no navegador/aparelho. Não existe sincronização automática entre aparelhos. Esta atualização preserva os dados já existentes na chave local do aplicativo e acrescenta os novos campos.
+
+Atualização: observações e medidas agora podem ser editadas; alimentação reduz o avanço da meta quando houver excesso ou falta; medidas usam apenas a data do registro.
